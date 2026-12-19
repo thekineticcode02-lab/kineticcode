@@ -1,0 +1,25 @@
+SETUP (about 10 minutes, free)
+
+1. Go to sheets.google.com and create a new blank Google Sheet. Name it "Kinetic Code Enquiries".
+2. In the sheet: Extensions > Apps Script.
+3. Delete the default code. Paste everything from Code.gs into the Code.gs file.
+4. Click the + next to Files > HTML. Name it exactly: Admin. Delete its content and paste everything from Admin.html.
+5. In Code.gs, set ADMIN_EMAIL (your email) and ADMIN_PASSWORD (a long password only you know).
+6. Click Deploy > New deployment > gear icon > Web app.
+     Execute as: Me
+     Who has access: Anyone
+   Click Deploy and allow the permissions Google asks for (it needs to use your Sheet and send email).
+7. Copy the Web app URL (ends in /exec).
+8. In your website file (kinetic-code.html), find  var ENQUIRY_URL = ""  and paste the URL between the quotes.
+9. Open the same URL in your browser to see your dashboard. Sign in with ADMIN_PASSWORD.
+
+If you edit the Apps Script code later: Deploy > Manage deployments > edit > New version > Deploy.
+
+PHOTO UPLOADS ("Add photo" button in Our work)
+1. Paste the updated Code.gs into Apps Script (replace everything) and click Save.
+2. Deploy > Manage deployments > edit (pencil) > Version: New version > Deploy.
+   The Web app URL stays the same, so js/config.js does not change.
+3. On the website, click "+ Add photo", enter ADMIN_PASSWORD, choose a photo and click Upload.
+   The photo is resized, saved in the Google Drive folder "Kinetic Code Gallery"
+   and added to the new "Gallery" tab of your Sheet. It appears in the gallery straight away.
+4. To remove a photo: delete its row in the Gallery tab and move its file to Trash in Drive.

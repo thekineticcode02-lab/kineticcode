@@ -1,0 +1,43 @@
+IMAGE MANIFEST
+==============
+All images are WebP, already cropped and compressed for the web.
+Originals (full resolution) are still in the Google Drive folder "Genral photos" (names below).
+
+root
+  crest.webp           hero crest (1000 px wide)
+  og.jpg               link-preview image (1200x630)
+
+TEAM (images/team/, portrait 4:5, about 340x425)
+  novel.webp          Novel Jekrus            Founder
+  raksha.webp         Raksha Mewada           Neuro Physiotherapy Head
+  scholastica.webp    Scholastica Furtado     Community Head
+  janvhi.webp         Janvhi Satam            Sports Physio Lead
+  samuel.webp         Samuel Joseph           Sports Strategist
+  jonathan.webp       Jonathan Bense          Football Coach
+  nikhil.webp         Nikhil Shirse           Basketball Coach
+  krisha.webp         Krisha Shah             Performance Data Lead
+  sanjivan.webp       Sanjivan Dongardive     Social Media Head
+  (Alvin James has no photo yet, so a gold silhouette is shown. Add images/team/alvin.webp and set p: in js/config.js)
+
+GALLERY (images/gallery/, widths 360 to 480 px)
+  gallery/g1.webp       Team moments                  Drive: Genral photos / IMG_20260824_190722.jpg
+  gallery/g2.webp       Event physiotherapy           Drive: Genral photos / IMG_20251109_085700.jpg
+  gallery/g3.webp       Physio at events              Drive: Genral photos / IMG_20260516_180948.jpg
+  gallery/g4.webp       Kids coaching                 Drive: Genral photos / IMG_20261007_090555.jpg
+  gallery/g5.webp       Medical and recovery zone     Drive: Genral photos / IMG_20261115_092930_1.jpg
+  gallery/g6.webp       Sports massage at events      Drive: Genral photos / IMG_20260222_055802.jpg
+  gallery/g7.webp       Football events               Drive: Genral photos / RDS_3195.jpg
+  gallery/g8.webp       On-ground physiotherapy       Drive: Genral photos / IMG_20260517_181139.jpg
+  gallery/g9.webp       Physio workshop               Drive: Genral photos / IMG_20251109_075522.jpg
+  gallery/g10.webp      Basketball coaching           Drive: Genral photos / IMG_20261007_090729.jpg
+  gallery/g11.webp      Stretching and recovery       Drive: Genral photos / IMG_20251109_091834.jpg
+  gallery/g12.webp      Chess                         Drive: Genral photos / IMG_20260125_120259.jpg
+  gallery/g13.webp      Pickleball tournament         Drive: Genral photos / IMG_20261003_094458.jpg
+  gallery/g14.webp      Table tennis                  Drive: Genral photos / IMG_20251108_123411.jpg
+  gallery/g15.webp      Health check camp             Drive: Genral photos / IMG_20260322_101922.jpg
+  gallery/g16.webp      Fitness session               Drive: Genral photos / IMG_20260422_200508_2.jpg
+  gallery/g17.webp      Mobility work at events       Drive: Genral photos / IMG_20251109_075608.jpg
+  gallery/g18.webp      Young athlete care            Drive: Genral photos / IMG_20251123_073950.jpg
+  gallery/g19.webp      Football party                Drive: Genral photos / RDS_3120.jpg
+  gallery/g20.webp      Awards day                    Drive: Genral photos / IMG_20241015_182331.jpg
+  gallery/g21.webp      Kids football                 Drive: Genral photos / IMG_20261007_085608.jpg
